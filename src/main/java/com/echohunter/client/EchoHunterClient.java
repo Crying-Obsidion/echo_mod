@@ -72,8 +72,11 @@ public class EchoHunterClient implements ClientModInitializer {
     public static void applyUniforms(PostEffectProcessor processor) {
         processor.setUniforms("ColorReveal", colorReveal);
         processor.setUniforms("WaveRadius", waveRadius);
-        processor.setUniforms("WaveCenter", waveCenterX, waveCenterY);
-        processor.setUniforms("WaveColor", waveR, waveG, waveB);
+        processor.setUniforms("WaveCenterX", waveCenterX);
+        processor.setUniforms("WaveCenterY", waveCenterY);
+        processor.setUniforms("WaveR", waveR);
+        processor.setUniforms("WaveG", waveG);
+        processor.setUniforms("WaveB", waveB);
         processor.setUniforms("EdgeStrength", 1.15f);
     }
 

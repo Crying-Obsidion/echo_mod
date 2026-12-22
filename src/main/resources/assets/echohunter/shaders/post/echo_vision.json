@@ -10,9 +10,12 @@
       "uniforms": [
         { "name": "ColorReveal", "values": [ 0.0 ] },
         { "name": "WaveRadius", "values": [ 0.0 ] },
-        { "name": "WaveCenter", "values": [ 0.5, 0.5 ] },
-        { "name": "WaveColor", "values": [ 0.22, 0.75, 0.98 ] },
-        { "name": "EdgeStrength", "values": [ 1.0 ] }
+        { "name": "WaveCenterX", "values": [ 0.5 ] },
+        { "name": "WaveCenterY", "values": [ 0.5 ] },
+        { "name": "WaveR", "values": [ 0.22 ] },
+        { "name": "WaveG", "values": [ 0.75 ] },
+        { "name": "WaveB", "values": [ 0.98 ] },
+        { "name": "EdgeStrength", "values": [ 1.15 ] }
       ]
     },
     {

@@ -8,8 +8,11 @@ in vec2 oneTexel;
 uniform vec2 InSize;
 uniform float ColorReveal;
 uniform float WaveRadius;
-uniform vec2 WaveCenter;
-uniform vec3 WaveColor;
+uniform float WaveCenterX;
+uniform float WaveCenterY;
+uniform float WaveR;
+uniform float WaveG;
+uniform float WaveB;
 uniform float EdgeStrength;
 
 out vec4 fragColor;
@@ -38,7 +41,7 @@ void main() {
 
     // Aspect-corrected distance from the sound wave center on screen
     float aspect = InSize.x / max(InSize.y, 1.0);
-    vec2 delta = texCoord - WaveCenter;
+    vec2 delta = texCoord - vec2(WaveCenterX, WaveCenterY);
     delta.x *= aspect;
     float dist = length(delta);
 
@@ -47,9 +50,10 @@ void main() {
     float revealAmount = clamp(insideWave * ColorReveal * 1.15, 0.0, 1.0);
 
     // Glowing wavefront ring at the edge of the soundwave
+    vec3 waveColor = vec3(WaveR, WaveG, WaveB);
     float ringBand = 1.0 - smoothstep(0.0, 0.055, abs(dist - WaveRadius));
     float ringVisible = ringBand * clamp(ColorReveal * 1.3, 0.0, 1.0);
-    vec3 ringGlow = WaveColor * ringVisible * (0.45 + 0.95 * edge);
+    vec3 ringGlow = waveColor * ringVisible * (0.45 + 0.95 * edge);
 
     vec3 finalRgb = mix(silentWorld, centerCol.rgb, revealAmount) + ringGlow;
     fragColor = vec4(finalRgb, 1.0);

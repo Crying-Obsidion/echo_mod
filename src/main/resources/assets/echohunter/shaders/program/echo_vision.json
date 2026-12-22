@@ -16,8 +16,11 @@
     { "name": "OutSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
     { "name": "ColorReveal", "type": "float", "count": 1, "values": [ 0.0 ] },
     { "name": "WaveRadius", "type": "float", "count": 1, "values": [ 0.0 ] },
-    { "name": "WaveCenter", "type": "float", "count": 2, "values": [ 0.5, 0.5 ] },
-    { "name": "WaveColor", "type": "float", "count": 3, "values": [ 0.22, 0.75, 0.98 ] },
-    { "name": "EdgeStrength", "type": "float", "count": 1, "values": [ 1.0 ] }
+    { "name": "WaveCenterX", "type": "float", "count": 1, "values": [ 0.5 ] },
+    { "name": "WaveCenterY", "type": "float", "count": 1, "values": [ 0.5 ] },
+    { "name": "WaveR", "type": "float", "count": 1, "values": [ 0.22 ] },
+    { "name": "WaveG", "type": "float", "count": 1, "values": [ 0.75 ] },
+    { "name": "WaveB", "type": "float", "count": 1, "values": [ 0.98 ] },
+    { "name": "EdgeStrength", "type": "float", "count": 1, "values": [ 1.15 ] }
   ]
 }
