@@ -1,0 +1,24 @@
+{
+  "targets": [
+    "swap"
+  ],
+  "passes": [
+    {
+      "name": "echohunter:echo_vision",
+      "intarget": "minecraft:main",
+      "outtarget": "swap",
+      "uniforms": [
+        { "name": "ColorReveal", "values": [ 0.0 ] },
+        { "name": "WaveRadius", "values": [ 0.0 ] },
+        { "name": "WaveCenter", "values": [ 0.5, 0.5 ] },
+        { "name": "WaveColor", "values": [ 0.22, 0.75, 0.98 ] },
+        { "name": "EdgeStrength", "values": [ 1.0 ] }
+      ]
+    },
+    {
+      "name": "blit",
+      "intarget": "swap",
+      "outtarget": "minecraft:main"
+    }
+  ]
+}

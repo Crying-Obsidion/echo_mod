@@ -1,0 +1,23 @@
+{
+  "blend": {
+    "func": "add",
+    "srcrgb": "one",
+    "dstrgb": "zero"
+  },
+  "vertex": "sobel",
+  "fragment": "echohunter:echo_vision",
+  "attributes": [ "Position" ],
+  "samplers": [
+    { "name": "DiffuseSampler" }
+  ],
+  "uniforms": [
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "InSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+    { "name": "OutSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+    { "name": "ColorReveal", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "WaveRadius", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "WaveCenter", "type": "float", "count": 2, "values": [ 0.5, 0.5 ] },
+    { "name": "WaveColor", "type": "float", "count": 3, "values": [ 0.22, 0.75, 0.98 ] },
+    { "name": "EdgeStrength", "type": "float", "count": 1, "values": [ 1.0 ] }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "echohunter",
+  "version": "${version}",
+  "name": "Echo Hunter (Эхо-Охотник)",
+  "description": "Игра со звуком для Minecraft 1.21.1 Fabric: у охотника всё чёрное с белыми обводками, а любой шум возвращает цвет звуковой волной.",
+  "authors": [
+    "EchoHunter"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.echohunter.EchoHunterMod"
+    ],
+    "client": [
+      "com.echohunter.client.EchoHunterClient"
+    ]
+  },
+  "mixins": [
+    "echohunter.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
